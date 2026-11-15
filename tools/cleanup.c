@@ -14,17 +14,12 @@
 
 static int wipe_sectors(struct disk_definition *def)
 {
-	struct cpm_fs_dir *dirp;
 	struct cpm_fs *fs;
 	int status;
 
 	status =
 		cpm_fs_new(&def->attrs, &read_sector, &write_sector, NULL, &fs);
 	if (status)
-		goto end;
-
-	status = cpm_fs_opendir(fs, &dirp);
-	if (status != CPM_SUCCESS)
 		goto end;
 
 	status = cpm_fs_wipe_unused_sectors(fs);
