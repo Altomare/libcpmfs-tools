@@ -9,7 +9,8 @@
 
 #include "disk_definitions.h"
 
-//static uint32_t welect_w80_skew[26] = {1, 7, 13, 19, 25, 5, 11, 17, 23, 3, 9, 15, 21, 1, 7, 13, 19, 25, 5, 11, 17, 23, 3, 9, 15, 21};
+/* CP/M 3 on 8" double-sided disk.
+ * First track is FM and contains CP/M. 26 sectors of 128 bytes */
 static uint32_t welect_w80_skew[26] = {1, 14, 10, 23, 6, 19, 2, 15, 11, 24, 7, 20, 3, 16, 12, 25, 8, 21, 4, 17, 13, 26, 9, 22, 5, 18};
 static struct disk_definition welect_w80 = {
 	.shortname = "welect_w80",
