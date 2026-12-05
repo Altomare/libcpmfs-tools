@@ -58,7 +58,7 @@ DiskSettings Bondwell12(
     .sector_count = 18,
     .sector_size = 256,
     .block_size = 2048,
-    .max_dir_entries = 64,
+    .max_dir_entries = 128,
     .skew_table = bondwell_12_skew,
     .skew_factor = 0,
     .boot_cylinders = 2,
